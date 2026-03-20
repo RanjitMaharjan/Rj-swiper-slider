@@ -1,9 +1,12 @@
 <?php
 /**
- * Plugin Name: RJ Swiper Widget
- * Description: Custom Elementor Swiper Slider Widget
- * Version: 1.0.0
- * Author: RJ
+ * Plugin Name: Rj Widget
+ * Plugin URI:  https://example.com/custom-elementor-widget
+ * Description: Just a simple swiper widget demo
+ * Version:     1.0.0
+ * Author:      Ranjit Maharjan
+ * Author URI:  https://portfolio-in-react-iota-three.vercel.app/
+ * Text Domain: custom-swiper-elementor-widget
  */
 
 if (!defined('ABSPATH')) exit;

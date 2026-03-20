@@ -196,7 +196,7 @@ class RJ_Swiper_Widget extends Widget_Base {
             ]
         );
 
-        // Button Background Color
+        // content Background Color
         $this->add_control(
             'content_bg_color',
             [
@@ -208,6 +208,7 @@ class RJ_Swiper_Widget extends Widget_Base {
             ]
         );
 
+         // pagination show and hide
         $this->add_control(
             'show_pagination',
             [
@@ -220,6 +221,7 @@ class RJ_Swiper_Widget extends Widget_Base {
             ]
         );
 
+        $this->end_controls_section();
 
     }
 
@@ -287,6 +289,7 @@ class RJ_Swiper_Widget extends Widget_Base {
 
                         <div class="rj-next swiper-button-next"><i class="fas fa-arrow-right"></i></div>
                         <div class="rj-prev swiper-button-prev"><i class="fas fa-arrow-left"></i></div>
+                        <!-- inorder to show or hide the pagination -->
                         <?php if ($settings['show_pagination'] === 'yes') : ?>
                             <div class="rj-pagination swiper-pagination"></div>
                         <?php endif; ?>

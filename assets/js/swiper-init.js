@@ -12,6 +12,13 @@ jQuery(window).on('elementor/frontend/init', function () {
                 observer: true,
                 observeParents: true,
 
+                // this is added for the autoplay of the carousel and also pause the carousel on hover
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false, 
+                    pauseOnMouseEnter: true,     
+                },
+
                 navigation: {
                     nextEl: $scope.find('.swiper-button-next')[0],
                     prevEl: $scope.find('.swiper-button-prev')[0],
@@ -22,6 +29,7 @@ jQuery(window).on('elementor/frontend/init', function () {
                     clickable: true,
                 },
 
+                // responsive of slider ie; how many slider to show after or before certain screen size
                 breakpoints: {
                     0: { slidesPerView: 1 },
                     768: { slidesPerView: 1 },
